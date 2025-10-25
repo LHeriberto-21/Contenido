@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login and register</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+        <div class="contenedor--todo">
+
+            <div class="caja-trasera">
+                <div class="caja-trasera-login">
+                    <h3>Bienvenido</h3>
+                    <p>
+                        Conecta tu cuenta para ingresar a la pagina
+                    </p>
+                    <button id="pagina-emergente">
+                        <a href="../sitioweb/index.html">Pagina web</a>
+                    </button>
+                </div>
+                <div class="caja-trasera-register">
+                    <h3>Aun no tienes una cuenta?</h3>
+                    <p>
+                        Registrate para que puedas iniciar sesion
+                    </p>
+                    <button id="btn-registrarse">Registrarse</button>
+                </div>
+            </div>
+
+            <!--Formmulario de login and register-->
+            <div class="contenedor__login-register">
+                <form id="register" class="formulario-register">
+                    <h2>Registrarse</h2>
+                    <input id="username" type="text" placeholder="Nombre Completo">
+                    <input id="email" type="text" placeholder="Correo electrónico" required>
+                    <input id="password" type="password" placeholder="Contraseña">
+                    <button type="submit">Registrarse</button>
+                </form>
+            </div>
+        </div>
+        <div id="responseMessage"></div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
+
+
+ <!--Login-->
+                <!-- <form id="login" class="formulario-login">
+                    <h2>Iniciar sesion</h2>
+                    <input id="email" type="text" placeholder="Correo Electronico">
+                    <input id="password" type="password" placeholder="contraseña">
+                    <button type="submit">Entrar</button>
+                </form> -->
+                <!--registro-->
+            <!-- <form id="registerForm" action="/register" method="POST"> -->
+                    <!-- Otros campos del formulario como username, password, email -->
+                    <!-- <input type="text" name="username" placeholder="Nombre de usuario">
+                    <input type="password" name="password" placeholder="Contraseña">
+                    <input type="email" name="email" placeholder="Correo electrónico"> -->
+                    
+                    <!-- Widget de Google reCAPTCHA -->
+                    <!-- <div class="g-recaptcha" data-sitekey="TU_SITE_KEY"></div>
+                    
+                    <button type="submit">Registrarse</button>
+                </form> -->
+                
+                <!-- Incluir el script de reCAPTCHA -->
+                <!-- <script src="https://www.google.com/recaptcha/api.js" async defer></script> -->
+                

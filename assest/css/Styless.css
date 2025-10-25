@@ -1,0 +1,172 @@
+html{
+    background-repeat: no-repeat;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: auto;
+    justify-content: center;
+    text-indent: 30px;
+}
+
+.titulo-cabeza{
+    text-align: center;
+    background-color: white
+}
+
+.titulo-pagina{
+    color: rgb(red, green, blue);
+    font-size: x-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navegacion-pagina ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    background-color: #333;
+
+}
+
+.navegacion-pagina ul li {
+    display: inline;
+
+}
+
+.navegacion-pagina ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+}
+
+.navegacion-pagina ul li a:hover{
+    background-color: #555;
+}
+
+main{
+    align-items: center;
+    padding: 0;
+    display: block;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.primera-seccion{
+    text-align: center;
+    text-indent: 50px;
+}
+
+.segunda-seccion{
+    display: flex;
+    width: 600;
+    height: 430;
+    background-color: black;
+}
+
+.segunda-seccion img{
+    width: 0px;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: .8;
+    transition: .5s ease;
+}
+
+.segunda-seccion img:hover{
+    cursor: crosshair;
+    width: 300px;
+    opacity: 1;
+    filter: contrast(120%);
+}
+
+.tercera-seccion{
+    text-align: center;
+    justify-content: center;
+}
+
+.tercera-seccion h2{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.tercera-seccion p{
+    justify-items: center;
+    font: 200;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.tercera-seccion img{
+    flex-grow: 1;
+    object-fit: cover;
+    width: 400px;
+    height: 200px;
+    opacity: .5;
+    transition: .5s ease;
+}
+
+.tercera-seccion img:hover{
+    cursor: crosshair;
+    width: 500px;
+    height: 300px;
+    opacity: 1;
+    filter: contrast(120%)
+}
+
+.cuarta-seccion{
+    justify-content: center;
+    text-align: center;
+}
+
+.cuarta-seccion h2{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cuarta-seccion p{
+    justify-items: center;
+    font: 200;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.cuarta-seccion img{
+    width: 400px;
+    height: 250px;
+    flex-grow: 1;
+    opacity: .5;
+    transition: .5s ease;
+}
+
+.cuarta-seccion img:hover{
+    width: 500px;
+    height: 350px;
+    opacity: 1;
+    filter: contrast(120%);
+    cursor: crosshair;
+}
+
+.ultima-seccion{
+    justify-content: center;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.ultima-seccion h2{
+    font-size: xx-large;
+    color: red;
+}
+
+.ultima-seccion p{
+    justify-self: unset;
+    text-align: center;
+}
+
+.ultima-seccion img{
+    width: 400px;
+    height: 250px;
+    opacity: .7;
+    transition: .5s ease;
+}
+
+.ultima-seccion img:hover{
+    width: 500px;
+    height: 350px;
+    opacity: 1;
+    cursor: crosshair;
+}
